@@ -398,7 +398,7 @@ export default function PainelTv() {
 					</div>
 				</footer>
 
-				<QrDoPlantao />
+				<QrDoPlantao tela={tela} pessoasNasIndicacoes={dados?.indicacoes.ranking.length} />
 
 				{faixa.atual && <FaixaDeLead key={faixa.atual[0].id} leads={faixa.atual} aoTerminar={faixa.proximo} />}
 
