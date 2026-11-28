@@ -185,6 +185,7 @@ Depois de trocar qualquer variável na Vercel, faça **Redeploy**.
 | `PIPEFY_TOKEN` | Pipefy → configurações da conta → Personal access tokens | Vercel e `.env.local` | Atualizar; Auditoria mostra carga do Pipefy sem erro |
 | `SUPABASE_SERVICE_ROLE_KEY` | Supabase → Project Settings → API keys | Vercel e `.env.local` | Abrir o dashboard; `npx tsx scripts/auditar-banco.ts` |
 | Domínio de produção | Vercel → Domains | Vault `app_base_url` e secret `VERCEL_URL` do GitHub | `select public.url_do_disparo('pipefy');` |
+| Chave do QR do plantão | É a `PLANTAO_TV_CHAVE` do back do ImpulCCE (Render); troca-se lá | **Não fica na Vercel nem no repo:** só na URL que a TV abre, `/tv?plantao=<chave>` | Abrir essa URL: o QR aparece no canto e muda a cada 30 s. Chave errada mostra "Chave da TV inválida." no lugar do QR |
 
 ## Aplicar uma migration
 
