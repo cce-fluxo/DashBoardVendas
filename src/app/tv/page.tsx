@@ -33,6 +33,7 @@ import { IndicacoesTv } from "@/components/tv/IndicacoesTv";
 import { CoordenacoesTv } from "@/components/tv/CoordenacoesTv";
 import { MetasTv } from "@/components/tv/MetasTv";
 import { OutboundTv } from "@/components/tv/OutboundTv";
+import { QrDoPlantao } from "@/components/tv/QrDoPlantao";
 import { RankingTv } from "@/components/tv/RankingTv";
 import { COR, NUMERO } from "@/components/tv/formato";
 
@@ -396,6 +397,8 @@ export default function PainelTv() {
 						</div>
 					</div>
 				</footer>
+
+				<QrDoPlantao />
 
 				{faixa.atual && <FaixaDeLead key={faixa.atual[0].id} leads={faixa.atual} aoTerminar={faixa.proximo} />}
 

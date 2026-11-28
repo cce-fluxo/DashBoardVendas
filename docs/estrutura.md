@@ -68,6 +68,7 @@ testáveis sem rede; quem faz rede está isolado em poucos arquivos (`sync-*.ts`
 | `dashboard/metas/page.tsx` | **Metas**: atingimento geral e por coordenação |
 | `dashboard/auditoria/page.tsx` | **Auditoria**: última carga de cada fonte, rejeições, cobertura, snapshots, divergência entre séries de meta, responsáveis sem pessoa, "Conferir um número" |
 | `tv/layout.tsx`, `tv/page.tsx` | **Painel de TV**: canvas 1920×1080, telas girando a cada 18 s (componentes em `src/components/tv/`). Contrato novo (não visto por este navegador; assinado há ≤ 7 dias ou, sem data, do mês corrente; com valor) toma a tela por 12 s em `Comemoracao.tsx`; `/tv?comemorar` mostra com o mais recente. Teclas: setas trocam de tela, espaço pausa, R recarrega das fontes. Desenho no Figma Make `vMPbgU4OPKh16hHZZVJfXf` |
+| `tv/page.tsx` + `components/tv/QrDoPlantao.tsx` | **QR do plantão do ImpulCCE**, fixo no canto inferior direito, acima do rodapé: iframe de `https://impulcce.vercel.app/tv/qr`, cujo link muda a cada 30 s. Só aparece com `/tv?plantao=<chave da TV>` (a `PLANTAO_TV_CHAVE` do back do ImpulCCE); sem o parâmetro, a TV fica como antes |
 
 ### Rotas de API
 

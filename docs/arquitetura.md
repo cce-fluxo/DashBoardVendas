@@ -204,6 +204,12 @@ flowchart TB
 Nenhuma credencial chega ao navegador: não existe variável `NEXT_PUBLIC_*`, e
 todas as rotas que falam com o banco rodam no servidor.
 
+A única chave que passa pelo navegador é a do QR do plantão do ImpulCCE, e só
+no da TV: ela vem na URL que a TV abre (`/tv?plantao=<chave>`) e vai para o
+iframe do ImpulCCE. Não está no código, no bundle nem na Vercel, porque o `/tv`
+abre sem login e uma chave guardada aqui viraria QR válido para quem tivesse o
+link.
+
 ## Stack
 
 | Parte       | Tecnologia                                                                                 | Atenção                                                                                                                                                            |
