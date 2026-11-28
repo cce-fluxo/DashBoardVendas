@@ -398,14 +398,14 @@ export default function PainelTv() {
 					</div>
 				</footer>
 
-				<QrDoPlantao tela={tela} pessoasNasIndicacoes={dados?.indicacoes.ranking.length} />
-
 				{faixa.atual && <FaixaDeLead key={faixa.atual[0].id} leads={faixa.atual} aoTerminar={faixa.proximo} />}
 
 				{comemoracao.atual && (
 					<Comemoracao key={chaveDoFechado(comemoracao.atual)} f={comemoracao.atual} aoTerminar={comemoracao.proximo} />
 				)}
 			</div>
+
+			<QrDoPlantao tela={tela} pessoasNasIndicacoes={dados?.indicacoes.ranking.length} escondido={!!comemoracao.atual} />
 		</div>
 	);
 }
