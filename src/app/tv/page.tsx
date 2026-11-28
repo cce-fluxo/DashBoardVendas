@@ -405,7 +405,7 @@ export default function PainelTv() {
 				)}
 			</div>
 
-			<QrDoPlantao tela={tela} pessoasNasIndicacoes={dados?.indicacoes.ranking.length} escondido={!!comemoracao.atual} />
+			<QrDoPlantao tela={tela} pessoasNasIndicacoes={dados?.indicacoes.ranking.length} escondido={!!comemoracao.atual || !!faixa.atual} />
 		</div>
 	);
 }
